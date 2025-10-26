@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — everyoneisdumbfast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="left">
+      <a href="index.html" class="logo-glitch" data-text="everyoneisdumbfast">everyoneisdumbfast</a>
+    </div>
+    <div class="right">
+      <a href="signin.html"><button class="ghost">Sign in</button></a>
+      <a href="cart.html"><button class="primary">Shop</button></a>
+    </div>
+  </header>
+
+  <main class="main" style="min-height:60vh; padding-bottom:60px;">
+    <section class="featured">
+      <h2>Your Cart</h2>
+      <div id="cartArea" class="cart-area">
+        <!-- cart items injected here -->
+      </div>
+
+      <div id="cartSummary" class="cart-summary hidden">
+        <div class="summary-row">
+          <div><strong>Subtotal</strong></div>
+          <div id="subtotal">€0</div>
+        </div>
+        <div class="summary-actions">
+          <button id="clearCart" class="ghost">Clear cart</button>
+          <button id="checkoutBtn" class="primary">Checkout</button>
+        </div>
+      </div>
+
+      <div id="emptyCart" class="muted">Your cart is empty. <a href="index.html">Explore collection</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="logo-glitch" data-text="everyoneisdumbfast">everyoneisdumbfast</div>
+      <p class="muted">A speculative clothing house experimenting with materials, color, and motion.</p>
+    </div>
+    <div class="links">
+      <div><strong>Shop</strong><br/>New arrivals<br/>Best sellers</div>
+      <div><strong>Company</strong><br/>About<br/>Sustainability</div>
+      <div><strong>Support</strong><br/>Contact<br/>Shipping</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

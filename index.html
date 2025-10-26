@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>everyoneisdumbfast — Future Clothing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Intro overlay -->
+  <div id="intro" class="intro" aria-hidden="false">
+    <div class="intro-inner" role="dialog" aria-label="Initializing">
+      <div class="logo-glitch intro-logo" data-text="everyoneisdumbfast">everyoneisdumbfast</div>
+      <div class="loading-text" id="loadingText">initializing future environment...</div>
+      <div class="progress" aria-hidden="true">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <div class="small-note">press any key or click to skip</div>
+    </div>
+  </div>
+
+  <!-- Main site -->
+  <div id="site" class="site hidden" aria-hidden="true">
+    <header class="site-header">
+      <div class="left">
+        <div class="logo-glitch" data-text="everyoneisdumbfast">everyoneisdumbfast</div>
+        <nav class="nav" aria-label="Primary">
+          <a href="#new">New</a><a href="#collections">Collections</a><a href="#tech">Tech</a>
+        </nav>
+      </div>
+      <div class="right">
+        <button class="ghost" aria-label="Sign in">Sign in</button>
+        <button class="primary" aria-label="Shop">Shop</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Hero with parallax layers -->
+      <section class="hero" id="hero">
+        <div class="parallax-layer bg-layer" data-speed="0.12"></div>
+        <div class="hero-left parallax-layer" data-speed="0.45">
+          <h1>Future clothing<br/><span class="accent">for the fast &amp; curious.</span></h1>
+          <p class="lead">Seamless materials, generative colorways and garments that adapt to you. Designed to feel like tomorrow — today.</p>
+          <div class="hero-actions">
+            <button class="primary large">Explore Collection</button>
+            <button class="ghost">Learn how it works</button>
+          </div>
+          <div class="badges">
+            <span>Limited</span><span>Reactive fabrics</span><span>Carbon-aware</span>
+          </div>
+        </div>
+
+        <div class="hero-right parallax-layer" data-speed="0.7">
+          <div class="product-card highlight hover-3d" data-tilt>
+            <img class="silhouette" src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1400&auto=format&fit=crop&crop=entropy" alt="Phase Jacket">
+            <div class="prod-meta">
+              <div class="title">Phase Jacket</div>
+              <div class="sub">€399 • Adaptive outer shell</div>
+              <div class="prod-actions">
+                <button class="outline">View</button>
+                <button class="primary buy">Buy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- floating orbs -->
+          <div class="orb orb-1" aria-hidden="true"></div>
+          <div class="orb orb-2" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Featured grid -->
+      <section class="featured" id="collections">
+        <h2>Featured</h2>
+        <div class="grid">
+          <article class="item hover-3d" data-tilt>
+            <div class="item-art">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop&crop=entropy" alt="Aero Suit">
+            </div>
+            <div class="item-info">
+              <div>
+                <div class="name">Aero Suit</div>
+                <div class="desc">Lightweight, climate-reactive fabric.</div>
+              </div>
+              <div>
+                <div class="price">€299</div>
+                <div class="item-actions"><button class="small">Add</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item hover-3d" data-tilt>
+            <div class="item-art">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1543132222-727a0e9f8a2c?q=80&w=1200&auto=format&fit=crop&crop=entropy" alt="Neon Wrap">
+            </div>
+            <div class="item-info">
+              <div>
+                <div class="name">Neon Wrap</div>
+                <div class="desc">Self-adjusting silhouette with glow trim.</div>
+              </div>
+              <div>
+                <div class="price">€149</div>
+                <div class="item-actions"><button class="small">Add</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item hover-3d" data-tilt>
+            <div class="item-art">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1520975912970-1b9a1b5e0d86?q=80&w=1200&auto=format&fit=crop&crop=entropy" alt="Flux Socks">
+            </div>
+            <div class="item-info">
+              <div>
+                <div class="name">Flux Socks</div>
+                <div class="desc">Kinetic energy return weave.</div>
+              </div>
+              <div>
+                <div class="price">€39</div>
+                <div class="item-actions"><button class="small">Add</button></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item hover-3d" data-tilt>
+            <div class="item-art">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop&crop=entropy" alt="Phase Boots">
+            </div>
+            <div class="item-info">
+              <div>
+                <div class="name">Phase Boots</div>
+                <div class="desc">Adaptive sole, responsive grip.</div>
+              </div>
+              <div>
+                <div class="price">€219</div>
+                <div class="item-actions"><button class="small">Add</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div>
+          <div class="logo-glitch" data-text="everyoneisdumbfast">everyoneisdumbfast</div>
+          <p class="muted">A speculative clothing house experimenting with materials, color, and motion.</p>
+        </div>
+        <div class="links">
+          <div><strong>Shop</strong><br/>New arrivals<br/>Best sellers</div>
+          <div><strong>Company</strong><br/>About<br/>Sustainability</div>
+          <div><strong>Support</strong><br/>Contact<br/>Shipping</div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- small modal for buy confirmation -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite">Added to cart ✓</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
